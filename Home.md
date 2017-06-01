@@ -1,10 +1,8 @@
 # Ardos
 <p>
     <img src="https://github.com/guttih/ardos/blob/master/public/images/logo.png" align="left" width="100" height="100" border="0" title="Ardos a home control system" />
-       Ardos is a system for controlling devices and appliances from anywere.  It is made up by two components.  A node server and A device server.  The main benefits of this system is your ability to create your own controls and cards, which other users logged in to your system can use to control devices you deside to put on your cards.  These devices will then be connected to some of your appliances, maybe something like water valves, turn on the heater.  I am currently developing logging, which will allow device to log the device status to the Ardos node server.  Allowing a users to monitor running devices and their status.
+       Ardos is a system for controlling devices and appliances from anywhere.  It is made up by two components.  A node server and A device server.  The main benefits of this system is your ability to create your own controls and cards, which other users logged in to your system can use to control devices you desire to put on your cards.  These devices will then be connected to some of your appliances, maybe something like water valves which allows water to flow to your hot tup, turn on the heater in your far-away summer cabin, or just turn lights on or off.  I am currently developing logging, which will allow device to log the device status to the Ardos node server.  Allowing users to monitor running devices and their status which would for example allow users to setup a home made weather station by connecting a temperature-, rain- and wind sensor.
 </p>
-
-<br>
 
 ## Video intoduction
 
