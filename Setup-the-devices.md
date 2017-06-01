@@ -1,15 +1,11 @@
-# Ardos - How to setup the devices
-<img src="https://github.com/guttih/ardos/raw/master/public/images/logo.png" width="100" height="100" border="0" title="Click to view in nicer format" />
+### Description on how to setup these two devices
 
-  Description on how to setup these two devices
- - 
 
 |||
 | ----------------------------------- |:-------------------------------------|
-| <img src="https://github.com/guttih/ardos/blob/master/docs/images/esp8266.png" width="100" alt="The esp8266 module">      | The **NodeMCU 1.0 (ESP-12E Module)** which has the Esp8266 wifi chip on board. |
+| <img src="https://github.com/guttih/ardos/blob/master/docs/images/esp8266.png" width="100" alt="The esp8266 module">              | The **NodeMCU 1.0 (ESP-12E Module)** which has the Esp8266 wifi chip on board. |
 | <img src="https://github.com/guttih/ardos/blob/master/docs/images/esp32DevModule.PNG" width="100" alt="The esp32 development module">| The **ESP32 DEV Module** which has the Esp32 Wifi and bluetooth chip on board.. |
  
-
 
 ## Why we need to setup a device
 In order to be able to communicate with the device using Ardos, you will need to setup your computer so you can use it to send a program to the device.  This program is called the Device server.  The device server will allow the Node server to view and change values on the device it self.  To get the device server onto the device you will need to follow the instructions below.  
