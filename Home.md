@@ -17,7 +17,7 @@ Is a server created with node.js.  This server creates webpages which can be vie
 The server provides connections to many devices and uses passport to make sure that the user is authenticated before he is able to give commands to the server running on the devices.
 
 ## The Device server
-This program needs to be uploaded on the device you want to control from the node server.  This program is created with a click of a button on Node server.
+This program needs to be uploaded on the device you want to control from the node server.  This program is created with a click of a button in the Node server.
 
  
 ## Devices
