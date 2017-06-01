@@ -7,3 +7,6 @@ You will need to install the following if you haven't already.
     - *ESP32 Development Module* will need the [ESP32 Arduino Core](https://github.com/espressif/arduino-esp32) 
     - *NodeMCU 1.0 (ESP-12E Module)* will need the [ESP8266 core for Arduino](https://github.com/esp8266/Arduino)  
  installation [instructions](docs/device-setup.md)
+
+## How to install and setup
+Click [here](https://github.com/guttih/ardos/wiki/installation) for information on how to install and setup the system.
