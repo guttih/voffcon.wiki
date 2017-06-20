@@ -27,7 +27,7 @@ cd bin
 mongod.exe --directoryperdb --dbpath C:\MongoDB\Server\3.2\data\db --logpath C:\MongoDB\Server\3.2\log\mongodb.log --logappend
 ```
 
-#### Installing Ardos node server on Ubuntu 16.04 (Linux) when all prerequisites are missing
+#### Installing VoffCon node server on Ubuntu 16.04 (Linux) when all prerequisites are missing
 Assuming that you do not have Mongodb, nodejs or npm installed.  This would be the process you would follow.
 
 ##### Reload local package database
@@ -52,7 +52,7 @@ sudo apt install npm
 
 ```
 
-#### Install packages which the Ardos app server uses and running the server
+#### Install packages which the VoffCon app server uses and running the server
 ```shell
 npm install
 node app
