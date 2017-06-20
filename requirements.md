@@ -9,4 +9,4 @@ You will need to install the following if you haven't already.
  installation [instructions](docs/device-setup.md)
 
 ## How to install and setup
-Click [here](https://github.com/guttih/ardos/wiki/installation) for information on how to install and setup the system.
+Click [here](https://github.com/guttih/voffcon/wiki/installation) for information on how to install and setup the system.
