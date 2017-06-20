@@ -1,4 +1,4 @@
-        Ardos is a system for controlling devices and appliances from anywhere.
+        VoffCon is a system for controlling devices and appliances from anywhere.
         It consists of two programs.  A “node server” and a “device server”.
         Copyright (C) 2016  Gudjon Holm Sigurdsson
 
@@ -14,7 +14,7 @@
         You should have received a copy of the GNU General Public License
         along with this program.  If not, see <http://www.gnu.org/licenses/>.
         
-[Click here](https://github.com/guttih/ardos/blob/master/docs/licence/COPYING.md) for a copy of the licence.
+[Click here](https://github.com/guttih/voffcon/blob/master/docs/licence/COPYING.md) for a copy of the licence.
 
 You can contact the author by sending email to gudjonholm@gmail.com or 
 by regular post to the address Haseyla 27, 260 Reykjanesbar, Iceland.
